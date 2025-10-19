@@ -1,0 +1,14 @@
+{
+    "model_name": "ECNN_Potato_Disease_Classification_Improved",
+    "classes": [
+        "Potato___Early_blight",
+        "Potato___Late_blight",
+        "Potato___healthy"
+    ],
+    "input_shape": [
+        256,
+        256,
+        3
+    ],
+    "model_version": "v2"
+}
